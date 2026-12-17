@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E Hacking Logic | Tutorials</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #07110d;
+      color: #e8f5ed;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0d1c14;
+      padding: 35px 20px;
+      text-align: center;
+      border-bottom: 2px solid #20d878;
+    }
+
+    header h1 {
+      color: #27e783;
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #b7cbbd;
+    }
+
+    nav {
+      background: #10251a;
+      padding: 14px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #35e98b;
+      text-decoration: none;
+      margin: 8px;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 55px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #10251a, #07110d);
+    }
+
+    .hero h2 {
+      color: #35e98b;
+      font-size: 27px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #c6d7cb;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 25px 18px;
+    }
+
+    .section-title {
+      color: #35e98b;
+      margin: 25px 0 15px;
+      font-size: 23px;
+    }
+
+    .card {
+      background: #102018;
+      border: 1px solid #244b35;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      color: #42ed96;
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      color: #d0dfd4;
+    }
+
+    .card ul {
+      padding-left: 22px;
+      margin-top: 10px;
+    }
+
+    .highlight {
+      color: #40e990;
+      font-weight: bold;
+    }
+
+    .notice {
+      background: #142b1d;
+      border-left: 4px solid #27e783;
+      padding: 18px;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #0d1c14;
+      text-align: center;
+      padding: 25px;
+      margin-top: 30px;
+      color: #a9bdb0;
+    }
+
+    footer a {
+      color: #35e98b;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>E HACKING LOGIC</h1>
+    <p>Learning. Building. Protecting.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#tutorials">Tutorials</a>
+    <a href="#notes">Study Notes</a>
+    <a href="#ethics">Ethics</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to the Learning Centre</h2>
+    <p>
+      Explore cybersecurity, ethical hacking, Linux,
+      networking and web security through beginner-friendly
+      lessons and practical learning.
+    </p>
+  </section>
+
+  <main class="container">
+
+    <h2 class="section-title" id="tutorials">
+      Start Learning
+    </h2>
+
+    <div class="card">
+      <h3>1. Introduction to Cybersecurity</h3>
+      <p>
+        Cybersecurity is the practice of protecting computers,
+        mobile devices, networks and information from digital threats.
+      </p>
+      <ul>
+        <li>Understand online security.</li>
+        <li>Learn about common cyber threats.</li>
+        <li>Discover ways to protect personal information.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>2. Introduction to Ethical Hacking</h3>
+      <p>
+        Ethical hacking involves testing computer systems with
+        permission to identify security weaknesses and help fix them.
+      </p>
+      <ul>
+        <li>Understand permission and authorisation.</li>
+        <li>Learn responsible security testing.</li>
+        <li>Practise in legal training environments.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>3. Linux for Beginners</h3>
+      <p>
+        Linux is an operating system widely used in technology
+        and cybersecurity.
+      </p>
+      <ul>
+        <li>Understand the terminal.</li>
+        <li>Learn basic Linux commands.</li>
+        <li>Understand files and folders.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>4. Network Security</h3>
+      <p>
+        Network security focuses on protecting devices and
+        information as they communicate.
+      </p>
+      <ul>
+        <li>Learn about IP addresses.</li>
+        <li>Understand DNS and ports.</li>
+        <li>Discover firewalls and HTTPS.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>5. Web Security</h3>
+      <p>
+        Web security helps protect websites, visitors and
+        online information from security problems.
+      </p>
+      <ul>
+        <li>Understand HTTP and HTTPS.</li>
+        <li>Learn about secure passwords.</li>
+        <li>Recognise suspicious websites and messages.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>6. Malware Awareness</h3>
+      <p>
+        Malware is software designed to cause harm or perform
+        unwanted actions on a device.
+      </p>
+      <ul>
+        <li>Understand viruses and ransomware.</li>
+        <li>Learn how malware can spread.</li>
+        <li>Discover safe ways to protect devices.</li>
+      </ul>
+    </div>
+
+    <h2 class="section-title" id="notes">
+      Study Materials
+    </h2>
+
+    <div class="card">
+      <h3>Beginner Cybersecurity Notes</h3>
+      <p>
+        This section is for learning notes, explanations,
+        important definitions and revision materials.
+      </p>
+      <p class="highlight">
+        More study materials will be added as lessons grow.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Learning Articles</h3>
+      <p>
+        Read beginner articles about DNS, Linux commands,
+        passwords, ethical hacking, HTTPS and phishing awareness.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Video Lessons</h3>
+      <p>
+        Follow our learning journey through cybersecurity
+        introductions, explanations and educational videos.
+      </p>
+      <p class="highlight">
+        Video lessons will be added as they are prepared.
+      </p>
+    </div>
+
+    <h2 class="section-title" id="ethics">
+      Our Ethical Promise
+    </h2>
+
+    <div class="notice">
+      <p>
+        E Hacking Logic supports responsible cybersecurity education.
+        We only practise on our own devices, authorised training
+        laboratories and systems where permission has been granted.
+      </p>
+      <p>
+        Our goal is to learn, protect information and help make
+        the digital world safer.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p><strong>E Hacking Logic</strong></p>
+    <p>Learning. Building. Protecting.</p>
+    <p>© 2026 E Hacking Logic. All rights reserved.</p>
+    <p><a href="index.html">Return to Homepage</a></p>
+  </footer>
+
+</body>
+</html>
