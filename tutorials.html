@@ -1107,6 +1107,265 @@
     and remember that protecting information and respecting privacy are
     essential responsibilities in cybersecurity.
   </p>
+</section><section id="web-security-article">
+  <h2>Web Security Fundamentals: A Comprehensive Beginner's Guide</h2>
+
+  <p>
+    Web security is the practice of protecting websites, web applications,
+    servers, databases, and users from digital threats. It helps ensure that
+    websites remain safe, reliable, and trustworthy.
+  </p>
+
+  <h3>1. What Is Web Security?</h3>
+  <p>
+    Web security involves the technologies, rules, and practices used to
+    protect websites and online services from unauthorised access, data theft,
+    manipulation, and disruption.
+  </p>
+  <p>
+    Every website that collects information, accepts user accounts, or
+    provides online services needs appropriate security measures.
+  </p>
+
+  <h3>2. Why Is Web Security Important?</h3>
+  <ul>
+    <li>Protects visitors' personal information.</li>
+    <li>Prevents unauthorised access to website accounts.</li>
+    <li>Helps protect business and customer data.</li>
+    <li>Reduces the risk of website disruption.</li>
+    <li>Builds trust between websites and visitors.</li>
+    <li>Helps maintain website reliability.</li>
+  </ul>
+
+  <h3>3. Understanding How Websites Work</h3>
+  <p>
+    A website usually involves several components working together:
+  </p>
+  <ul>
+    <li><strong>Browser:</strong> The application visitors use to access websites.</li>
+    <li><strong>Web Server:</strong> A system that stores or delivers website resources.</li>
+    <li><strong>HTML:</strong> Defines the structure and content of web pages.</li>
+    <li><strong>CSS:</strong> Controls the appearance and layout of web pages.</li>
+    <li><strong>JavaScript:</strong> Adds interactive behaviour to websites.</li>
+    <li><strong>Database:</strong> Stores information used by a website.</li>
+    <li><strong>Backend:</strong> Handles server-side operations and application logic.</li>
+  </ul>
+
+  <h3>4. What Is HTTPS?</h3>
+  <p>
+    HTTPS means Hypertext Transfer Protocol Secure. It protects communication
+    between a browser and a website using encryption through TLS.
+  </p>
+  <p>
+    HTTPS helps prevent unauthorised people from easily reading or changing
+    information while it travels between a visitor and a website.
+  </p>
+  <p>
+    A secure website commonly displays a padlock or security indicator in
+    the browser address bar. However, HTTPS alone does not guarantee that a
+    website is trustworthy.
+  </p>
+
+  <h3>5. Understanding Website Authentication</h3>
+  <p>
+    Authentication is the process of confirming the identity of someone
+    attempting to access a website or online account.
+  </p>
+  <p>Common authentication methods include:</p>
+  <ul>
+    <li>Username and password.</li>
+    <li>One-time verification codes.</li>
+    <li>Multi-factor authentication.</li>
+    <li>Biometric authentication where supported.</li>
+  </ul>
+  <p>
+    Websites should use secure authentication systems and avoid storing
+    passwords as ordinary readable text.
+  </p>
+
+  <h3>6. What Is Authorisation?</h3>
+  <p>
+    Authorisation determines what an authenticated user is allowed to access
+    or do within a website.
+  </p>
+  <p>
+    For example, an ordinary visitor may read public articles, while an
+    authorised administrator may manage website content.
+  </p>
+  <p>
+    Good authorisation practices give users only the permissions they need.
+  </p>
+
+  <h3>7. Common Web Security Vulnerabilities</h3>
+
+  <h4>Cross-Site Scripting (XSS)</h4>
+  <p>
+    XSS is a vulnerability that can allow untrusted content to execute as
+    script in another visitor's browser. Websites should validate input
+    and safely encode output.
+  </p>
+
+  <h4>SQL Injection</h4>
+  <p>
+    SQL injection occurs when unsafe handling of user input affects database
+    queries. Developers can reduce this risk by using parameterised queries
+    and secure database practices.
+  </p>
+
+  <h4>Broken Access Control</h4>
+  <p>
+    This happens when a website does not correctly enforce what users are
+    allowed to view or change.
+  </p>
+
+  <h4>Security Misconfiguration</h4>
+  <p>
+    Incorrect settings, unnecessary services, or exposed sensitive
+    information can create security weaknesses.
+  </p>
+
+  <h4>Cross-Site Request Forgery (CSRF)</h4>
+  <p>
+    CSRF can trick an authenticated browser into sending an unwanted request
+    to a website. Appropriate request protections help reduce this risk.
+  </p>
+
+  <h3>8. What Is Input Validation?</h3>
+  <p>
+    Input validation checks information submitted by visitors before a
+    website processes it.
+  </p>
+  <p>
+    For example, a registration form may check whether an email field
+    contains a valid email format.
+  </p>
+  <p>
+    Validation should happen on the server as well as in the browser.
+    Browser-side checks alone are not enough to protect a website.
+  </p>
+
+  <h3>9. Secure Password Storage</h3>
+  <p>
+    Websites should never store user passwords in plain text.
+    Passwords should be processed using recognised password-hashing
+    algorithms such as Argon2id, bcrypt, or scrypt.
+  </p>
+  <p>
+    These methods make it more difficult for stolen password databases
+    to expose users' original passwords.
+  </p>
+
+  <h3>10. Website Security Headers</h3>
+  <p>
+    Security headers are instructions sent by a website server to help
+    browsers apply additional security protections.
+  </p>
+  <ul>
+    <li><strong>Content-Security-Policy:</strong> Helps control which resources a page can load.</li>
+    <li><strong>Strict-Transport-Security:</strong> Encourages browsers to use HTTPS.</li>
+    <li><strong>X-Content-Type-Options:</strong> Helps prevent incorrect content-type interpretation.</li>
+    <li><strong>Referrer-Policy:</strong> Controls information included in referrer headers.</li>
+    <li><strong>Permissions-Policy:</strong> Controls access to certain browser features.</li>
+  </ul>
+
+  <h3>11. Secure Website Development Practices</h3>
+  <ul>
+    <li>Use updated frameworks and software.</li>
+    <li>Validate user input.</li>
+    <li>Encode untrusted output appropriately.</li>
+    <li>Protect administrator accounts.</li>
+    <li>Use HTTPS.</li>
+    <li>Keep sensitive information private.</li>
+    <li>Use secure password storage.</li>
+    <li>Back up important website data.</li>
+    <li>Review access permissions regularly.</li>
+    <li>Remove unnecessary software and services.</li>
+  </ul>
+
+  <h3>12. What Is Website Security Testing?</h3>
+  <p>
+    Website security testing is the process of checking a website for
+    security weaknesses so they can be corrected.
+  </p>
+  <p>
+    Security testing should be performed only on websites you own or
+    systems where you have clear permission.
+  </p>
+  <p>
+    Developers can also use code reviews, dependency checks, and
+    authorised testing environments to improve security.
+  </p>
+
+  <h3>13. Understanding the OWASP Top 10</h3>
+  <p>
+    OWASP is an organisation that provides resources for improving
+    application security.
+  </p>
+  <p>
+    Its OWASP Top 10 project highlights important categories of web
+    application security risks. It is a useful learning resource for
+    developers and cybersecurity beginners.
+  </p>
+  <p>
+    Learning these risks helps developers understand how to build
+    safer websites.
+  </p>
+
+  <h3>14. Web Security Tools</h3>
+  <ul>
+    <li><strong>Browser Developer Tools:</strong> Help developers inspect and troubleshoot their own websites.</li>
+    <li><strong>OWASP ZAP:</strong> A web application security testing tool for authorised environments.</li>
+    <li><strong>Burp Suite:</strong> A web security testing platform used in approved assessments.</li>
+    <li><strong>GitHub:</strong> Helps developers manage code and review project changes.</li>
+    <li><strong>Dependency Checkers:</strong> Help identify potentially vulnerable software components.</li>
+  </ul>
+
+  <h3>15. Safe Web Security Learning for Beginners</h3>
+  <p>
+    Beginners should start with web development fundamentals before
+    moving into security testing.
+  </p>
+  <ol>
+    <li>Learn basic HTML, CSS, and JavaScript.</li>
+    <li>Understand how browsers and web servers communicate.</li>
+    <li>Learn the difference between HTTP and HTTPS.</li>
+    <li>Study authentication and authorisation.</li>
+    <li>Learn common web security risks.</li>
+    <li>Practise in authorised educational laboratories.</li>
+    <li>Review and improve the security of your own projects.</li>
+  </ol>
+
+  <div class="notice">
+    <strong>Ethical Reminder:</strong>
+    Never test, access, or attempt to change another person's website
+    without clear permission. Responsible web security protects users,
+    information, and digital services.
+  </div>
+
+  <h3>16. Career Opportunities in Web Security</h3>
+  <ul>
+    <li>Web Security Analyst.</li>
+    <li>Application Security Engineer.</li>
+    <li>Web Developer.</li>
+    <li>Cybersecurity Analyst.</li>
+    <li>Security Tester.</li>
+    <li>Secure Software Developer.</li>
+  </ul>
+
+  <h3>17. Conclusion</h3>
+  <p>
+    Web security is essential for protecting websites, applications,
+    online accounts, and the information people share online.
+  </p>
+  <p>
+    By understanding HTTPS, authentication, access control, common
+    vulnerabilities, and secure development practices, beginners can
+    build a strong foundation in web security.
+  </p>
+  <p>
+    At E Hacking Logic, we encourage continuous learning, responsible
+    development, and the creation of safer digital experiences.
+  </p>
 </section>
   </main>
 
